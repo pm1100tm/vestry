@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router';
+import { Link, NavLink, useLocation, useSearchParams } from 'react-router';
 import { useCartItemCount, useCartStore } from '@/entities/cart';
 import { PRODUCT_CATEGORIES, PRODUCT_CATEGORY_LABELS } from '@/entities/product';
 import { createCategoryPath, ROUTE_PATTERNS } from '@/shared/config';
@@ -69,19 +69,28 @@ export function SiteHeader() {
           linkClassName="min-h-11 px-2"
         />
       </nav>
-      <button
-        type="button"
-        className="relative -mr-2.5 grid size-11 place-items-center"
-        aria-label={`장바구니, ${cartItemCount}개 담김`}
-        onClick={openCartDrawer}
-      >
-        <Icon name="bag" />
-        {cartItemCount > 0 && (
-          <span className="absolute top-0.5 right-0 min-w-5 rounded-full bg-tape px-1 text-center text-xs leading-5 font-semibold">
-            {cartItemCount}
-          </span>
-        )}
-      </button>
+      <div className="-mr-2.5 flex items-center">
+        <NavLink
+          to={ROUTE_PATTERNS.myPage}
+          className="flex min-h-11 min-w-11 items-center justify-center gap-1.5 px-2 hover:tape-underline-2 aria-[current=page]:font-semibold aria-[current=page]:tape-underline-2"
+        >
+          <Icon name="user" />
+          <span className="max-md:sr-only">마이페이지</span>
+        </NavLink>
+        <button
+          type="button"
+          className="relative grid size-11 place-items-center"
+          aria-label={`장바구니, ${cartItemCount}개 담김`}
+          onClick={openCartDrawer}
+        >
+          <Icon name="bag" />
+          {cartItemCount > 0 && (
+            <span className="absolute top-0.5 right-0 min-w-5 rounded-full bg-tape px-1 text-center text-xs leading-5 font-semibold">
+              {cartItemCount}
+            </span>
+          )}
+        </button>
+      </div>
       <SideDrawer title="메뉴" isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
         <nav aria-label="옷 종류">
           <CategoryMenu

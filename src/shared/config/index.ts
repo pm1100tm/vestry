@@ -1,3 +1,4 @@
+export { CURRENT_USER_ID } from './current-user';
 export {
   createCategoryPath,
   createProductDetailPath,

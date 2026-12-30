@@ -1,10 +1,5 @@
-import { useBodyProfileStore, type BodyGender } from '@/entities/body-profile';
+import { BODY_GENDER_OPTIONS, useBodyProfileStore } from '@/entities/body-profile';
 import { SegmentedControl } from '@/shared/ui';
-
-const GENDER_OPTIONS: ReadonlyArray<{ value: BodyGender; label: string }> = [
-  { value: 'female', label: '여성' },
-  { value: 'male', label: '남성' },
-];
 
 export function GenderSelector() {
   const gender = useBodyProfileStore((state) => state.gender);
@@ -13,7 +8,7 @@ export function GenderSelector() {
     <SegmentedControl
       legend="성별"
       isLegendHidden
-      options={GENDER_OPTIONS}
+      options={BODY_GENDER_OPTIONS}
       selectedValue={gender}
       onSelect={selectGender}
     />
