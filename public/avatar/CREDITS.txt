@@ -1,0 +1,35 @@
+# 3D 에셋 출처
+
+바디 메시와 체형 타깃: MakeHuman (www.makehumancommunity.org), CC0 1.0
+
+의류 메시와 텍스처: MakeHuman Community Assets
+(https://static.makehumancommunity.org/assets/assetpacks.html).
+웹용으로 용량을 줄이고 색을 바꿀 수 있게 텍스처를 가공했다.
+
+| 파일 | 원본 이름 | 저작자 | 라이선스 |
+| --- | --- | --- | --- |
+| cable-turtleneck | mindfront_knitted_sweater_01 | Mindfront | CC BY 4.0 |
+| rib-crew-knit | toigo_fisherman_sweater | Margaret Toigo | CC0 1.0 |
+| semi-crop-tee | toigo_basic_tucked_t-shirt | Margaret Toigo | CC0 1.0 |
+| pique-henley | namuhekam_male_polo_shirt | Namuhekam | CC0 1.0 |
+| work-shirt | elvs_male_shirt_untucked_bd1 | Elvaerwyn | CC BY |
+| stripe-shirt | male_casualsuit03 | MakeHuman Team | CC0 1.0 |
+| hooded-sweatshirt | elvs_hooded_sweat_jacket1 | Elvaerwyn | CC BY |
+| belted-coat | punkduck_winter_coat | punkduck | CC BY 3.0 |
+| field-jacket | male_casualsuit05 | MakeHuman Team | CC0 1.0 |
+| nordic-cardigan | mindfront_lusekofta | Mindfront | CC BY 4.0 |
+| long-cardigan | mindfront_cardigan_long_open_front | Mindfront | CC BY 4.0 |
+| washed-denim | male_casualsuit06 | MakeHuman Team | CC0 1.0 |
+| skinny-denim | punkduck_female_tight_jeans | punkduck | CC BY 3.0 |
+| wool-slacks | toigo_wool_pants | Margaret Toigo | CC0 1.0 |
+| wide-slacks | elvs_gored_elephant_pants | Elvaerwyn | CC BY |
+| a-line-skirt | sonicteam998_maria_skirt | sonicteam998 | CC BY 3.0 |
+| pleats-midi-skirt | elvs_gored_midi_skirt | Elvaerwyn | CC BY |
+| tweed-dress | mindfront_f_dress_11 | Mindfront | CC BY 4.0 |
+| shift-dress | toigo_shift_dress | Margaret Toigo | CC0 1.0 |
+| navy-suit | toigo_male_suit_3 | Margaret Toigo | CC0 1.0 |
+
+- CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+- CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- CC BY (버전 표기 없음): 원본에 "CC-BY" 로만 적혀 있다.

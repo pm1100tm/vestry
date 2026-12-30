@@ -1,0 +1,67 @@
+.footer {
+  padding: clamp(2.5rem, 6vw, 4.5rem) var(--page-gutter) 2rem;
+  background: var(--color-ink);
+  color: var(--color-studio-light);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2.5rem clamp(2rem, 6vw, 6rem);
+}
+
+.logo {
+  display: block;
+  height: 2.5rem;
+  margin-bottom: 1.25rem;
+  color: var(--color-surface);
+}
+
+.meaning {
+  max-width: 26rem;
+}
+
+.heading {
+  margin-bottom: 0.5rem;
+  color: var(--color-surface);
+  font-size: var(--text-body);
+}
+
+.link {
+  display: inline-block;
+  padding-block: 0.25rem;
+  text-underline-offset: 0.25em;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline-color: var(--color-tape);
+}
+
+.facts {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 0.25rem;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  font-size: var(--text-small);
+}
+
+@media (max-width: 47.99rem) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .columns > :first-child {
+    grid-column: 1 / -1;
+  }
+}

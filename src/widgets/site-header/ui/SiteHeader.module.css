@@ -1,0 +1,101 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  height: var(--header-height);
+  padding-inline: var(--page-gutter);
+  background: var(--color-surface);
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.logo {
+  height: 1.75rem;
+}
+
+.navigation {
+  flex: 1;
+}
+
+.menu {
+  display: flex;
+  gap: clamp(0.25rem, 1.5vw, 1.25rem);
+}
+
+.menuLink {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+}
+
+.menuLink:hover,
+.menuLink[aria-current] {
+  background: linear-gradient(var(--color-tape), var(--color-tape)) center bottom 0.375rem /
+    calc(100% - 1rem) 0.5rem no-repeat;
+}
+
+.menuLink[aria-current] {
+  font-weight: 600;
+}
+
+.menuButton,
+.cartButton {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  background: transparent;
+}
+
+.menuButton {
+  display: none;
+  margin-left: -0.625rem;
+}
+
+.cartButton {
+  margin-right: -0.625rem;
+}
+
+.cartCount {
+  position: absolute;
+  top: 0.125rem;
+  right: 0;
+  min-width: 1.25rem;
+  padding: 0 0.25rem;
+  border-radius: 1rem;
+  background: var(--color-tape);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  text-align: center;
+}
+
+.drawerMenu .menuLink {
+  min-height: 3.5rem;
+  padding: 0;
+  font-size: var(--text-lead);
+}
+
+@media (max-width: 47.99rem) {
+  .header {
+    justify-content: space-between;
+  }
+
+  .navigation {
+    display: none;
+  }
+
+  .menuButton {
+    display: grid;
+  }
+}

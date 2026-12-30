@@ -1,0 +1,26 @@
+.form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.girthsLegend {
+  font-weight: 600;
+}
+
+.girthsHelp {
+  margin-block: 0.25rem 0.75rem;
+  color: var(--color-ink-muted);
+  font-size: var(--text-small);
+}
+
+.girthFields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 0.625rem;
+}
+
+.clearButton {
+  margin: 0.5rem 0 0 -0.75rem;
+  font-size: var(--text-small);
+}

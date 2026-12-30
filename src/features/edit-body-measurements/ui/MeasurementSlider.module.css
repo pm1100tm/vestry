@@ -1,0 +1,14 @@
+.row {
+  display: grid;
+  grid-template-columns: 1fr 6.5rem;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.slider {
+  grid-column: 1 / -1;
+}

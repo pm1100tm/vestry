@@ -1,0 +1,116 @@
+.tape {
+  --centimeter: calc(100% / var(--stage-height-cm));
+  --thumb-length: 2.75rem;
+
+  position: absolute;
+  inset-block: 0;
+  width: 3.25rem;
+}
+
+.strip {
+  position: absolute;
+  bottom: calc(var(--centimeter) * var(--floor-margin-cm));
+  width: 100%;
+  height: calc(var(--centimeter) * var(--tape-length-cm));
+  background:
+    repeating-linear-gradient(
+        to top,
+        var(--color-ink) 0 1.5px,
+        transparent 1.5px calc(100% / var(--tape-length-cm) * 10)
+      )
+      left / 55% 100% no-repeat,
+    repeating-linear-gradient(
+        to top,
+        var(--color-ink) 0 1px,
+        transparent 1px calc(100% / var(--tape-length-cm) * 5)
+      )
+      left / 38% 100% no-repeat,
+    repeating-linear-gradient(
+        to top,
+        rgb(23 35 59 / 55%) 0 1px,
+        transparent 1px calc(100% / var(--tape-length-cm))
+      )
+      left / 22% 100% no-repeat,
+    var(--color-tape);
+  box-shadow: 0 6px 18px -8px rgb(23 35 59 / 45%);
+}
+
+.number {
+  position: absolute;
+  right: 0.25rem;
+  bottom: calc(100% / var(--tape-length-cm) * var(--mark-cm));
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  transform: translateY(-3px);
+}
+
+.reading {
+  position: absolute;
+  bottom: calc(var(--centimeter) * (var(--floor-margin-cm) + var(--height-cm)));
+  left: 100%;
+  padding: 0.25rem 0.625rem 0.25rem 0.875rem;
+  background: var(--color-ink);
+  color: var(--color-surface);
+  font-size: var(--text-lead);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+  white-space: nowrap;
+  transform: translateY(50%);
+  clip-path: polygon(0 50%, 0.5rem 0, 100% 0, 100% 100%, 0.5rem 100%);
+  pointer-events: none;
+}
+
+.unit {
+  margin-left: 0.125rem;
+  font-size: 0.75em;
+  font-weight: 400;
+}
+
+/* 손잡이 중심이 눈금과 맞도록 손잡이 길이의 절반씩 위아래로 넓힌다. */
+.slider {
+  position: absolute;
+  bottom: calc(
+    var(--centimeter) * (var(--floor-margin-cm) + var(--minimum-cm)) - var(--thumb-length) / 2
+  );
+  left: 0;
+  width: 100%;
+  height: calc(var(--centimeter) * (var(--maximum-cm) - var(--minimum-cm)) + var(--thumb-length));
+  margin: 0;
+  background: transparent;
+  cursor: ns-resize;
+  appearance: none;
+  direction: rtl;
+  touch-action: none;
+  writing-mode: vertical-lr;
+}
+
+.slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+
+.slider::-webkit-slider-thumb {
+  width: 3.25rem;
+  height: var(--thumb-length);
+  border: 0;
+  background: linear-gradient(var(--color-ink), var(--color-ink)) center / 100% 4px no-repeat;
+  appearance: none;
+}
+
+.slider::-moz-range-thumb {
+  width: 3.25rem;
+  height: var(--thumb-length);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(var(--color-ink), var(--color-ink)) center / 100% 4px no-repeat;
+}
+
+@media (max-width: 47.99rem) {
+  .tape {
+    width: 2.75rem;
+  }
+}

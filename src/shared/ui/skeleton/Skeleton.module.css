@@ -1,0 +1,11 @@
+.skeleton {
+  display: block;
+  background: var(--color-studio-light);
+  animation: pulse 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  to {
+    background: var(--color-studio);
+  }
+}

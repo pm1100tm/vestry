@@ -1,0 +1,1579 @@
+[
+  {
+    "productId": "cable-turtleneck",
+    "name": "케이블 터틀넥 니트",
+    "category": "top",
+    "targetGender": "female",
+    "price": 89000,
+    "originalPrice": null,
+    "badge": "new",
+    "summary": "목을 한 번 접어 입는 도톰한 케이블 니트",
+    "description": [
+      "세로로 길게 흐르는 케이블 조직이 상체를 길어 보이게 합니다. 목은 접었을 때 턱에 닿지 않는 7cm 높이로 짰습니다.",
+      "울에 나일론을 섞어 가볍고, 팔꿈치가 늘어나는 것을 줄였습니다. 안에 얇은 티셔츠 한 장을 입을 수 있는 여유가 있습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "oatmeal",
+        "name": "오트밀",
+        "hex": "#d8c7a6"
+      },
+      {
+        "colorId": "charcoal",
+        "name": "차콜",
+        "hex": "#4b4d52"
+      },
+      {
+        "colorId": "burgundy",
+        "name": "버건디",
+        "hex": "#6e2531"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 93,
+        "waistCm": 89,
+        "lengthCm": 60.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 98,
+        "waistCm": 94,
+        "lengthCm": 61.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 103,
+        "waistCm": 99,
+        "lengthCm": 63.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 108,
+        "waistCm": 104,
+        "lengthCm": 64.5
+      }
+    ],
+    "material": "울 60%, 나일론 30%, 캐시미어 10%",
+    "careInstructions": [
+      "30도 이하 찬물에 단독 손세탁",
+      "뉘어서 그늘에 건조",
+      "보풀은 전용 제거기로 정리"
+    ],
+    "easeGuideCm": {
+      "minimum": 4,
+      "maximum": 16
+    },
+    "garment": {
+      "garmentId": "cable-turtleneck",
+      "drape": 0.7
+    },
+    "pairedProductIds": [
+      "skinny-denim"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 2,
+    "releasedOn": "2026-12-18"
+  },
+  {
+    "productId": "rib-crew-knit",
+    "name": "골지 크루넥 니트",
+    "category": "top",
+    "targetGender": "male",
+    "price": 69000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "사계절 단독으로 입는 중간 두께 골지 니트",
+    "description": [
+      "몸을 조이지 않는 넓은 골지라서 편하게 떨어집니다. 넥라인은 두 겹으로 마감해 여러 번 입어도 늘어지지 않습니다.",
+      "셔츠 위에 겹쳐 입거나 코트 안에 받쳐 입기 좋은 두께입니다."
+    ],
+    "colors": [
+      {
+        "colorId": "brick",
+        "name": "벽돌색",
+        "hex": "#8c3a2c"
+      },
+      {
+        "colorId": "navy",
+        "name": "네이비",
+        "hex": "#22304f"
+      },
+      {
+        "colorId": "ivory",
+        "name": "아이보리",
+        "hex": "#e9e2d0"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 102,
+        "waistCm": 98,
+        "lengthCm": 66.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 107,
+        "waistCm": 103,
+        "lengthCm": 67.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 112,
+        "waistCm": 108,
+        "lengthCm": 69.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 117,
+        "waistCm": 113,
+        "lengthCm": 70.5
+      }
+    ],
+    "material": "코튼 70%, 울 30%",
+    "careInstructions": [
+      "30도 이하 찬물에 단독 손세탁",
+      "뉘어서 그늘에 건조",
+      "보풀은 전용 제거기로 정리"
+    ],
+    "easeGuideCm": {
+      "minimum": 4,
+      "maximum": 16
+    },
+    "garment": {
+      "garmentId": "rib-crew-knit",
+      "drape": 0.7
+    },
+    "pairedProductIds": [
+      "washed-denim"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 1,
+    "releasedOn": "2026-10-02"
+  },
+  {
+    "productId": "semi-crop-tee",
+    "name": "세미크롭 티셔츠",
+    "category": "top",
+    "targetGender": "female",
+    "price": 29000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "허리선에서 끝나는 짧은 기장의 기본 티셔츠",
+    "description": [
+      "하이웨이스트 하의에 넣지 않고 입어도 허리선이 살아나는 길이입니다. 소매는 팔뚝 중간까지 내려옵니다.",
+      "30수 코마 원사를 두 겹으로 짜서 흰색도 비침이 적습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "white",
+        "name": "화이트",
+        "hex": "#f2f1ec"
+      },
+      {
+        "colorId": "moss",
+        "name": "모스",
+        "hex": "#66714a"
+      },
+      {
+        "colorId": "black",
+        "name": "블랙",
+        "hex": "#26272a"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 90,
+        "waistCm": 86,
+        "lengthCm": 48.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 95,
+        "waistCm": 91,
+        "lengthCm": 49.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 100,
+        "waistCm": 96,
+        "lengthCm": 51.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 105,
+        "waistCm": 101,
+        "lengthCm": 52.5
+      }
+    ],
+    "material": "코튼 100%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 2,
+      "maximum": 14
+    },
+    "garment": {
+      "garmentId": "semi-crop-tee",
+      "drape": 0.5
+    },
+    "pairedProductIds": [
+      "a-line-skirt"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 5,
+    "releasedOn": "2026-09-11"
+  },
+  {
+    "productId": "pique-henley",
+    "name": "피케 헨리넥 티셔츠",
+    "category": "top",
+    "targetGender": "male",
+    "price": 49000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "단추 두 개로 목을 여닫는 반팔 피케 티셔츠",
+    "description": [
+      "단추를 채우면 단정하고, 풀면 편안한 인상을 줍니다. 목둘레 안쪽에 테이프를 덧대 단추를 풀어도 형태가 유지됩니다.",
+      "통기성이 좋은 피케 조직이라 재킷 안에 입어도 답답하지 않습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "cobalt",
+        "name": "코발트",
+        "hex": "#2f55a4"
+      },
+      {
+        "colorId": "forest",
+        "name": "포레스트",
+        "hex": "#2f5143"
+      },
+      {
+        "colorId": "white",
+        "name": "화이트",
+        "hex": "#efeee9"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 101,
+        "waistCm": 98,
+        "lengthCm": 69.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 106,
+        "waistCm": 103,
+        "lengthCm": 70.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 111,
+        "waistCm": 108,
+        "lengthCm": 72.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 116,
+        "waistCm": 113,
+        "lengthCm": 73.5
+      }
+    ],
+    "material": "코튼 95%, 폴리우레탄 5%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 3,
+      "maximum": 15
+    },
+    "garment": {
+      "garmentId": "pique-henley",
+      "drape": 0.5
+    },
+    "pairedProductIds": [
+      "wool-slacks"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 11,
+    "releasedOn": "2026-06-20"
+  },
+  {
+    "productId": "work-shirt",
+    "name": "투포켓 워크 셔츠",
+    "category": "top",
+    "targetGender": "male",
+    "price": 65000,
+    "originalPrice": 79000,
+    "badge": "sale",
+    "summary": "가슴 주머니 두 개를 단 트윌 셔츠",
+    "description": [
+      "세탁할수록 부드러워지는 중간 두께 트윌입니다. 단독으로도, 티셔츠 위에 걸쳐도 어색하지 않은 기장입니다.",
+      "등판에 활동 주름을 넣어 팔을 앞으로 뻗어도 등이 당기지 않습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "sky",
+        "name": "스카이",
+        "hex": "#a9bfdb"
+      },
+      {
+        "colorId": "sand",
+        "name": "샌드",
+        "hex": "#c7b08a"
+      },
+      {
+        "colorId": "ink",
+        "name": "잉크",
+        "hex": "#2c3444"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 104,
+        "waistCm": 100,
+        "lengthCm": 74.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 109,
+        "waistCm": 105,
+        "lengthCm": 75.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 114,
+        "waistCm": 110,
+        "lengthCm": 77.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 119,
+        "waistCm": 115,
+        "lengthCm": 78.5
+      }
+    ],
+    "material": "코튼 100%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 5,
+      "maximum": 18
+    },
+    "garment": {
+      "garmentId": "work-shirt",
+      "drape": 0.55
+    },
+    "pairedProductIds": [
+      "wool-slacks"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 6,
+    "releasedOn": "2026-08-28"
+  },
+  {
+    "productId": "stripe-shirt",
+    "name": "버건디 스트라이프 셔츠",
+    "category": "top",
+    "targetGender": "male",
+    "price": 59000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "세로 줄무늬가 또렷한 레귤러 핏 셔츠",
+    "description": [
+      "선염 원사로 짠 줄무늬라 여러 번 세탁해도 색이 번지지 않습니다. 앞단추 줄과 줄무늬를 맞춰 재단했습니다.",
+      "니트 안에 입으면 깃과 소매 끝의 줄무늬만 살짝 드러납니다."
+    ],
+    "colors": [
+      {
+        "colorId": "burgundy",
+        "name": "버건디",
+        "hex": "#6b3036"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 103,
+        "waistCm": 99,
+        "lengthCm": 73.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 108,
+        "waistCm": 104,
+        "lengthCm": 74.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 113,
+        "waistCm": 109,
+        "lengthCm": 76.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 118,
+        "waistCm": 114,
+        "lengthCm": 77.5
+      }
+    ],
+    "material": "코튼 80%, 폴리에스터 20%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 4,
+      "maximum": 16
+    },
+    "garment": {
+      "garmentId": "stripe-shirt",
+      "drape": 0.45
+    },
+    "pairedProductIds": [
+      "washed-denim"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 14,
+    "releasedOn": "2026-09-25"
+  },
+  {
+    "productId": "hooded-sweatshirt",
+    "name": "하프집 후드 스웨트셔츠",
+    "category": "top",
+    "targetGender": "unisex",
+    "price": 79000,
+    "originalPrice": null,
+    "badge": "new",
+    "summary": "후드가 넓게 눕는 묵직한 스웨트셔츠",
+    "description": [
+      "두 겹 후드가 어깨 위로 자연스럽게 눕습니다. 앞트임이 있어 입고 벗을 때 머리가 헝클어지지 않습니다.",
+      "안쪽은 짧은 기모라 겨울 코트 안에 입어도 부해 보이지 않습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "olive",
+        "name": "올리브",
+        "hex": "#5b6347"
+      },
+      {
+        "colorId": "grey",
+        "name": "그레이",
+        "hex": "#a3a5a6"
+      },
+      {
+        "colorId": "black",
+        "name": "블랙",
+        "hex": "#2a2b2e"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 106,
+        "waistCm": 104,
+        "lengthCm": 67.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 111,
+        "waistCm": 109,
+        "lengthCm": 68.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 116,
+        "waistCm": 114,
+        "lengthCm": 70.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 121,
+        "waistCm": 119,
+        "lengthCm": 71.5
+      }
+    ],
+    "material": "코튼 85%, 폴리에스터 15%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 6,
+      "maximum": 22
+    },
+    "garment": {
+      "garmentId": "hooded-sweatshirt",
+      "drape": 0.3
+    },
+    "pairedProductIds": [
+      "washed-denim"
+    ],
+    "companionCategories": [
+      "bottom",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 4,
+    "releasedOn": "2026-12-11"
+  },
+  {
+    "productId": "belted-coat",
+    "name": "벨티드 울 코트",
+    "category": "outer",
+    "targetGender": "female",
+    "price": 209000,
+    "originalPrice": 298000,
+    "badge": "sale",
+    "summary": "벨트로 허리를 잡는 무릎 기장 코트",
+    "description": [
+      "큰 깃과 덧댄 주머니가 특징인 겨울 코트입니다. 벨트를 묶으면 허리선이 잡히고, 풀면 일자로 떨어집니다.",
+      "두께 있는 울 원단이지만 어깨 안감을 매끄럽게 처리해 니트 위에도 쉽게 걸칠 수 있습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "camel",
+        "name": "카멜",
+        "hex": "#b0926c"
+      },
+      {
+        "colorId": "smoke",
+        "name": "스모크",
+        "hex": "#7d8288"
+      },
+      {
+        "colorId": "ink",
+        "name": "잉크",
+        "hex": "#27304a"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 98,
+        "waistCm": 90,
+        "hipsCm": 106,
+        "lengthCm": 108
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 103,
+        "waistCm": 95,
+        "hipsCm": 111,
+        "lengthCm": 109
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 108,
+        "waistCm": 100,
+        "hipsCm": 116,
+        "lengthCm": 110
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 113,
+        "waistCm": 105,
+        "hipsCm": 121,
+        "lengthCm": 111
+      }
+    ],
+    "material": "울 80%, 폴리아미드 20%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 8,
+      "maximum": 22
+    },
+    "garment": {
+      "garmentId": "belted-coat",
+      "drape": 0.5
+    },
+    "pairedProductIds": [
+      "skinny-denim",
+      "cable-turtleneck"
+    ],
+    "companionCategories": [
+      "top",
+      "bottom",
+      "dress"
+    ],
+    "incompatibleProductIds": [
+      "a-line-skirt",
+      "pleats-midi-skirt",
+      "wide-slacks"
+    ],
+    "popularityRank": 3,
+    "releasedOn": "2026-11-20"
+  },
+  {
+    "productId": "field-jacket",
+    "name": "4포켓 필드 재킷",
+    "category": "outer",
+    "targetGender": "male",
+    "price": 159000,
+    "originalPrice": 199000,
+    "badge": "sale",
+    "summary": "스트라이프 셔츠를 겹친 레이어드 재킷",
+    "description": [
+      "덮개 달린 주머니 네 개를 단 필드 재킷입니다. 안쪽 스트라이프 셔츠가 함께 구성되어 한 벌로 겹쳐 입은 느낌을 냅니다.",
+      "겉감은 발수 가공한 코튼이라 가벼운 비는 털어낼 수 있습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "khaki",
+        "name": "카키",
+        "hex": "#4c5446"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 110,
+        "waistCm": 108,
+        "lengthCm": 70.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 115,
+        "waistCm": 113,
+        "lengthCm": 71.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 120,
+        "waistCm": 118,
+        "lengthCm": 73.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 125,
+        "waistCm": 123,
+        "lengthCm": 74.5
+      }
+    ],
+    "material": "겉감 코튼 100%, 안감 폴리에스터 100%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 8,
+      "maximum": 22
+    },
+    "garment": {
+      "garmentId": "field-jacket",
+      "drape": 0.2
+    },
+    "pairedProductIds": [
+      "washed-denim"
+    ],
+    "companionCategories": [
+      "bottom"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 7,
+    "releasedOn": "2026-11-06"
+  },
+  {
+    "productId": "nordic-cardigan",
+    "name": "노르딕 단추 카디건",
+    "category": "outer",
+    "targetGender": "female",
+    "price": 119000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "금속 단추를 단 북유럽 무늬 카디건",
+    "description": [
+      "노르웨이 전통 카디건 루세코프타의 점무늬를 자카드로 짰습니다. 단추 여섯 개는 무광 금속입니다.",
+      "허리에서 끝나는 기장이라 원피스 위에 걸치기 좋습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "fjord",
+        "name": "피오르 블루",
+        "hex": "#27407a"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 96,
+        "waistCm": 92,
+        "lengthCm": 57.0
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 101,
+        "waistCm": 97,
+        "lengthCm": 58.5
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 106,
+        "waistCm": 102,
+        "lengthCm": 60.0
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 111,
+        "waistCm": 107,
+        "lengthCm": 61.5
+      }
+    ],
+    "material": "울 100%",
+    "careInstructions": [
+      "30도 이하 찬물에 단독 손세탁",
+      "뉘어서 그늘에 건조",
+      "보풀은 전용 제거기로 정리"
+    ],
+    "easeGuideCm": {
+      "minimum": 5,
+      "maximum": 18
+    },
+    "garment": {
+      "garmentId": "nordic-cardigan",
+      "drape": 0.45
+    },
+    "pairedProductIds": [
+      "wide-slacks"
+    ],
+    "companionCategories": [
+      "top",
+      "bottom",
+      "dress"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 12,
+    "releasedOn": "2026-10-30"
+  },
+  {
+    "productId": "long-cardigan",
+    "name": "오픈 롱 카디건",
+    "category": "outer",
+    "targetGender": "female",
+    "price": 98000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "종아리까지 내려오는 여밈 없는 카디건",
+    "description": [
+      "앞을 여미지 않고 걸치는 디자인입니다. 원단 무게로 일자로 떨어져 움직일 때 옆선이 길게 드러납니다.",
+      "얇은 울이라 실내에서도 벗지 않고 입을 수 있습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "mist",
+        "name": "미스트",
+        "hex": "#8ba0a8"
+      },
+      {
+        "colorId": "cocoa",
+        "name": "코코아",
+        "hex": "#6a4c3b"
+      },
+      {
+        "colorId": "black",
+        "name": "블랙",
+        "hex": "#2b2c30"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 98,
+        "waistCm": 96,
+        "hipsCm": 106,
+        "lengthCm": 112
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 103,
+        "waistCm": 101,
+        "hipsCm": 111,
+        "lengthCm": 113
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 108,
+        "waistCm": 106,
+        "hipsCm": 116,
+        "lengthCm": 114
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 113,
+        "waistCm": 111,
+        "hipsCm": 121,
+        "lengthCm": 115
+      }
+    ],
+    "material": "울 50%, 비스코스 50%",
+    "careInstructions": [
+      "30도 이하 찬물에 단독 손세탁",
+      "뉘어서 그늘에 건조",
+      "보풀은 전용 제거기로 정리"
+    ],
+    "easeGuideCm": {
+      "minimum": 8,
+      "maximum": 26
+    },
+    "garment": {
+      "garmentId": "long-cardigan",
+      "drape": 0.2
+    },
+    "pairedProductIds": [
+      "skinny-denim",
+      "semi-crop-tee"
+    ],
+    "companionCategories": [
+      "top",
+      "bottom",
+      "dress"
+    ],
+    "incompatibleProductIds": [
+      "a-line-skirt",
+      "pleats-midi-skirt",
+      "wide-slacks",
+      "shift-dress"
+    ],
+    "popularityRank": 9,
+    "releasedOn": "2026-10-16"
+  },
+  {
+    "productId": "washed-denim",
+    "name": "워싱 스트레이트 데님",
+    "category": "bottom",
+    "targetGender": "male",
+    "price": 79000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "허벅지부터 밑단까지 일자로 떨어지는 데님",
+    "description": [
+      "무릎과 허벅지에 손으로 워싱을 넣어 입던 옷처럼 자연스럽습니다. 밑위가 길어 앉아도 허리가 내려가지 않습니다.",
+      "12온스 원단으로 봄가을은 물론 겨울까지 입기 좋습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "mid-blue",
+        "name": "중청",
+        "hex": "#4f7398"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 80,
+        "hipsCm": 98,
+        "lengthCm": 102
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 84,
+        "hipsCm": 102,
+        "lengthCm": 103
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 88,
+        "hipsCm": 106,
+        "lengthCm": 104
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 92,
+        "hipsCm": 110,
+        "lengthCm": 105
+      }
+    ],
+    "material": "코튼 99%, 폴리우레탄 1%",
+    "careInstructions": [
+      "첫 세탁은 단독으로",
+      "뒤집어서 찬물 세탁",
+      "직사광선을 피해 건조"
+    ],
+    "easeGuideCm": {
+      "minimum": 0,
+      "maximum": 10
+    },
+    "garment": {
+      "garmentId": "washed-denim",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "rib-crew-knit"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 8,
+    "releasedOn": "2026-07-03"
+  },
+  {
+    "productId": "skinny-denim",
+    "name": "스키니 스트레치 데님",
+    "category": "bottom",
+    "targetGender": "female",
+    "price": 69000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "다리선을 따라 붙는 신축성 데님",
+    "description": [
+      "사방으로 늘어나는 원단이라 몸에 붙어도 무릎을 굽히기 편합니다. 앞지퍼와 주머니는 일반 데님과 같은 구조입니다.",
+      "몸 치수보다 조금 작은 사이즈를 고르는 것이 정상적인 핏입니다."
+    ],
+    "colors": [
+      {
+        "colorId": "indigo",
+        "name": "인디고",
+        "hex": "#2f4468"
+      },
+      {
+        "colorId": "washed-black",
+        "name": "워시드 블랙",
+        "hex": "#3a3c41"
+      },
+      {
+        "colorId": "ecru",
+        "name": "에크루",
+        "hex": "#d9d1bf"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 66,
+        "hipsCm": 90,
+        "lengthCm": 96
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 70,
+        "hipsCm": 94,
+        "lengthCm": 97
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 74,
+        "hipsCm": 98,
+        "lengthCm": 98
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 78,
+        "hipsCm": 102,
+        "lengthCm": 99
+      }
+    ],
+    "material": "코튼 92%, 엘라스테인 8%",
+    "careInstructions": [
+      "첫 세탁은 단독으로",
+      "뒤집어서 찬물 세탁",
+      "직사광선을 피해 건조"
+    ],
+    "easeGuideCm": {
+      "minimum": -6,
+      "maximum": 4
+    },
+    "garment": {
+      "garmentId": "skinny-denim",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "cable-turtleneck"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 10,
+    "releasedOn": "2026-07-17"
+  },
+  {
+    "productId": "wool-slacks",
+    "name": "테이퍼드 울 슬랙스",
+    "category": "bottom",
+    "targetGender": "male",
+    "price": 109000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "발목으로 갈수록 좁아지는 울 슬랙스",
+    "description": [
+      "허벅지는 넉넉하고 밑단은 좁아 운동화와 구두 모두에 어울립니다. 허리 뒤쪽은 밴드라 오래 앉아도 편합니다.",
+      "구김이 잘 펴지는 울 혼방이라 하룻밤 걸어 두면 주름이 돌아옵니다."
+    ],
+    "colors": [
+      {
+        "colorId": "umber",
+        "name": "엄버",
+        "hex": "#574a3f"
+      },
+      {
+        "colorId": "charcoal",
+        "name": "차콜",
+        "hex": "#43464c"
+      },
+      {
+        "colorId": "stone",
+        "name": "스톤",
+        "hex": "#b5ad9e"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 80,
+        "hipsCm": 100,
+        "lengthCm": 100
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 84,
+        "hipsCm": 104,
+        "lengthCm": 101
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 88,
+        "hipsCm": 108,
+        "lengthCm": 102
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 92,
+        "hipsCm": 112,
+        "lengthCm": 103
+      }
+    ],
+    "material": "울 55%, 폴리에스터 43%, 폴리우레탄 2%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 0,
+      "maximum": 12
+    },
+    "garment": {
+      "garmentId": "wool-slacks",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "work-shirt"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 13,
+    "releasedOn": "2026-09-04"
+  },
+  {
+    "productId": "wide-slacks",
+    "name": "하이웨이스트 와이드 슬랙스",
+    "category": "bottom",
+    "targetGender": "female",
+    "price": 85000,
+    "originalPrice": null,
+    "badge": "new",
+    "summary": "허리는 잡고 밑단은 넓게 퍼지는 슬랙스",
+    "description": [
+      "배꼽 위로 올라오는 허리와 바닥에 닿을 듯한 밑단이 다리를 길어 보이게 합니다. 옆선에 삼각 천을 덧대 걸을 때 폭이 살아납니다.",
+      "짧은 상의와 함께 입으면 비율이 가장 좋습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "graphite",
+        "name": "그래파이트",
+        "hex": "#45474d"
+      },
+      {
+        "colorId": "teal",
+        "name": "딥 틸",
+        "hex": "#24505a"
+      },
+      {
+        "colorId": "camel",
+        "name": "카멜",
+        "hex": "#b08d62"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 68,
+        "hipsCm": 94,
+        "lengthCm": 104
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 72,
+        "hipsCm": 98,
+        "lengthCm": 105
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 76,
+        "hipsCm": 102,
+        "lengthCm": 106
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 80,
+        "hipsCm": 106,
+        "lengthCm": 107
+      }
+    ],
+    "material": "레이온 65%, 나일론 30%, 폴리우레탄 5%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 0,
+      "maximum": 12
+    },
+    "garment": {
+      "garmentId": "wide-slacks",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "semi-crop-tee"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 15,
+    "releasedOn": "2026-12-04"
+  },
+  {
+    "productId": "a-line-skirt",
+    "name": "A라인 미디 스커트",
+    "category": "bottom",
+    "targetGender": "female",
+    "price": 59000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "허리에서 밑단까지 곧게 퍼지는 스커트",
+    "description": [
+      "무릎을 살짝 덮는 길이로, 앉았을 때 올라가지 않도록 뒤쪽을 2cm 길게 재단했습니다.",
+      "힘 있는 원단이라 페티코트 없이도 A라인이 유지됩니다."
+    ],
+    "colors": [
+      {
+        "colorId": "bottle",
+        "name": "보틀 그린",
+        "hex": "#27493b"
+      },
+      {
+        "colorId": "mustard",
+        "name": "머스터드",
+        "hex": "#c08f2e"
+      },
+      {
+        "colorId": "navy",
+        "name": "네이비",
+        "hex": "#25304c"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 66,
+        "hipsCm": 96,
+        "lengthCm": 66
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 70,
+        "hipsCm": 100,
+        "lengthCm": 67
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 74,
+        "hipsCm": 104,
+        "lengthCm": 68
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 78,
+        "hipsCm": 108,
+        "lengthCm": 69
+      }
+    ],
+    "material": "폴리에스터 70%, 레이온 28%, 폴리우레탄 2%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 0,
+      "maximum": 12
+    },
+    "garment": {
+      "garmentId": "a-line-skirt",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "semi-crop-tee"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 16,
+    "releasedOn": "2026-08-14"
+  },
+  {
+    "productId": "pleats-midi-skirt",
+    "name": "고어드 플리츠 스커트",
+    "category": "bottom",
+    "targetGender": "female",
+    "price": 72000,
+    "originalPrice": 89000,
+    "badge": "sale",
+    "summary": "골반까지 붙다가 주름이 열리는 스커트",
+    "description": [
+      "골반 아래부터 주름이 열려 엉덩이가 부해 보이지 않습니다. 걸을 때 안쪽 주름 색이 번갈아 드러납니다.",
+      "주름은 열처리로 고정해 세탁 후에도 다릴 필요가 없습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "ash",
+        "name": "애시",
+        "hex": "#74787f"
+      },
+      {
+        "colorId": "wine",
+        "name": "와인",
+        "hex": "#5e2733"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "waistCm": 66,
+        "hipsCm": 94,
+        "lengthCm": 74
+      },
+      {
+        "sizeName": "M",
+        "waistCm": 70,
+        "hipsCm": 98,
+        "lengthCm": 75
+      },
+      {
+        "sizeName": "L",
+        "waistCm": 74,
+        "hipsCm": 102,
+        "lengthCm": 76
+      },
+      {
+        "sizeName": "XL",
+        "waistCm": 78,
+        "hipsCm": 106,
+        "lengthCm": 77
+      }
+    ],
+    "material": "폴리에스터 100%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 0,
+      "maximum": 12
+    },
+    "garment": {
+      "garmentId": "pleats-midi-skirt",
+      "drape": 0
+    },
+    "pairedProductIds": [
+      "cable-turtleneck"
+    ],
+    "companionCategories": [
+      "top",
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 17,
+    "releasedOn": "2026-10-09"
+  },
+  {
+    "productId": "tweed-dress",
+    "name": "체크 트위드 원피스",
+    "category": "dress",
+    "targetGender": "female",
+    "price": 138000,
+    "originalPrice": null,
+    "badge": "new",
+    "summary": "7부 소매의 흑백 체크 트위드 원피스",
+    "description": [
+      "목선과 소매 끝, 허리에 검은 테이프를 둘러 정돈된 인상을 줍니다. 뒤쪽 숨은 지퍼로 입고 벗습니다.",
+      "안감을 전체에 넣어 트위드 특유의 까슬거림이 피부에 닿지 않습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "mono",
+        "name": "모노 체크",
+        "hex": "#d5d2cb"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 91,
+        "waistCm": 74,
+        "hipsCm": 97,
+        "lengthCm": 92
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 96,
+        "waistCm": 79,
+        "hipsCm": 102,
+        "lengthCm": 93
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 101,
+        "waistCm": 84,
+        "hipsCm": 107,
+        "lengthCm": 94
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 106,
+        "waistCm": 89,
+        "hipsCm": 112,
+        "lengthCm": 95
+      }
+    ],
+    "material": "폴리에스터 60%, 코튼 25%, 울 15%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 3,
+      "maximum": 12
+    },
+    "garment": {
+      "garmentId": "tweed-dress",
+      "drape": 0.4
+    },
+    "pairedProductIds": [],
+    "companionCategories": [
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 18,
+    "releasedOn": "2026-12-22"
+  },
+  {
+    "productId": "shift-dress",
+    "name": "슬리브리스 시프트 원피스",
+    "category": "dress",
+    "targetGender": "female",
+    "price": 99000,
+    "originalPrice": null,
+    "badge": null,
+    "summary": "허리를 조이지 않는 민소매 원피스",
+    "description": [
+      "어깨에서 무릎 위까지 곧게 떨어져 허리와 배가 편합니다. 목과 암홀은 같은 원단 바이어스로 깔끔하게 감쌌습니다.",
+      "단독으로는 여름에, 셔츠나 니트 위에 겹치면 겨울까지 입을 수 있습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "navy",
+        "name": "네이비",
+        "hex": "#26355c"
+      },
+      {
+        "colorId": "clay",
+        "name": "테라코타",
+        "hex": "#a4533a"
+      },
+      {
+        "colorId": "black",
+        "name": "블랙",
+        "hex": "#28292c"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 92,
+        "waistCm": 84,
+        "hipsCm": 98,
+        "lengthCm": 88
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 97,
+        "waistCm": 89,
+        "hipsCm": 103,
+        "lengthCm": 89
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 102,
+        "waistCm": 94,
+        "hipsCm": 108,
+        "lengthCm": 90
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 107,
+        "waistCm": 99,
+        "hipsCm": 113,
+        "lengthCm": 91
+      }
+    ],
+    "material": "레이온 72%, 나일론 24%, 폴리우레탄 4%",
+    "careInstructions": [
+      "뒤집어서 30도 이하 세탁망 세탁",
+      "건조기 사용 금지",
+      "흰색과 짙은 색은 분리 세탁"
+    ],
+    "easeGuideCm": {
+      "minimum": 3,
+      "maximum": 16
+    },
+    "garment": {
+      "garmentId": "shift-dress",
+      "drape": 0.7
+    },
+    "pairedProductIds": [],
+    "companionCategories": [
+      "outer"
+    ],
+    "incompatibleProductIds": [],
+    "popularityRank": 19,
+    "releasedOn": "2026-05-29"
+  },
+  {
+    "productId": "navy-suit",
+    "name": "네이비 투버튼 수트",
+    "category": "set",
+    "targetGender": "male",
+    "price": 289000,
+    "originalPrice": 360000,
+    "badge": "sale",
+    "summary": "재킷, 바지, 셔츠, 타이까지 갖춘 한 벌",
+    "description": [
+      "어깨 패드를 얇게 넣어 몸의 선을 따라가는 투버튼 수트입니다. 셔츠와 타이, 행커치프가 함께 구성됩니다.",
+      "재킷과 바지는 같은 원단으로 재단해 따로 입어도, 같이 입어도 색이 맞습니다."
+    ],
+    "colors": [
+      {
+        "colorId": "navy",
+        "name": "네이비",
+        "hex": "#1f2c4c"
+      }
+    ],
+    "sizes": [
+      {
+        "sizeName": "S",
+        "chestCm": 106,
+        "waistCm": 94,
+        "hipsCm": 104,
+        "lengthCm": 74
+      },
+      {
+        "sizeName": "M",
+        "chestCm": 111,
+        "waistCm": 99,
+        "hipsCm": 109,
+        "lengthCm": 75
+      },
+      {
+        "sizeName": "L",
+        "chestCm": 116,
+        "waistCm": 104,
+        "hipsCm": 114,
+        "lengthCm": 76
+      },
+      {
+        "sizeName": "XL",
+        "chestCm": 121,
+        "waistCm": 109,
+        "hipsCm": 119,
+        "lengthCm": 77
+      }
+    ],
+    "material": "겉감 울 70%, 폴리에스터 30%",
+    "careInstructions": [
+      "드라이클리닝 권장",
+      "스팀다리미는 천을 덧대고 사용",
+      "어깨가 넓은 옷걸이에 보관"
+    ],
+    "easeGuideCm": {
+      "minimum": 6,
+      "maximum": 16
+    },
+    "garment": {
+      "garmentId": "navy-suit",
+      "drape": 0
+    },
+    "pairedProductIds": [],
+    "companionCategories": [],
+    "incompatibleProductIds": [],
+    "popularityRank": 20,
+    "releasedOn": "2026-11-13"
+  }
+]

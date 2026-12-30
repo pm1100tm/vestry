@@ -1,0 +1,83 @@
+.lines {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 5rem 1fr auto;
+  gap: 1rem;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  background: var(--color-studio-light);
+}
+
+.name {
+  font-weight: 500;
+}
+
+.name:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.option {
+  color: var(--color-ink-muted);
+  font-size: var(--text-small);
+}
+
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.5rem;
+  border: 1.5px solid var(--color-line);
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.quantity > span {
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+.stepButton {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  background: transparent;
+}
+
+.stepButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+.lineEnd {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+
+.lineEnd > button {
+  margin-right: -0.75rem;
+  color: var(--color-ink-muted);
+}
+
+.total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: var(--text-lead);
+}
+
+.demoNotice {
+  color: var(--color-ink-muted);
+  font-size: var(--text-small);
+}
