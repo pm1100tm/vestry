@@ -74,15 +74,15 @@ npm run dev
 
 ## 기술 구성
 
-| 역할          | 사용한 것                           |
-| ------------- | ----------------------------------- |
-| 화면          | React 19, TypeScript 7, CSS Modules |
-| 라우팅        | React Router 8                      |
-| 서버 데이터   | TanStack Query 5                    |
-| 브라우저 상태 | Zustand 5                           |
-| 3D            | three.js, React Three Fiber         |
-| 빌드와 검사   | Vite 8, Vitest 5, oxlint, steiger   |
-| 구조          | Feature-Sliced Design(FSD)          |
+| 역할          | 사용한 것                                          |
+| ------------- | -------------------------------------------------- |
+| 화면          | React 19, TypeScript 7, Tailwind CSS 4, Pretendard |
+| 라우팅        | React Router 8                                     |
+| 서버 데이터   | TanStack Query 5                                   |
+| 브라우저 상태 | Zustand 5                                          |
+| 3D            | three.js, React Three Fiber                        |
+| 빌드와 검사   | Vite 8, Vitest 5, oxlint, steiger                  |
+| 구조          | Feature-Sliced Design(FSD)                         |
 
 상태는 성격에 따라 나눕니다.
 
@@ -151,7 +151,8 @@ vestry/
 
 - 이름만 보고 역할을 알 수 있게 짓습니다. `data`, `item`, `handler` 대신 `cartLine`, `fittedGarment`, `requestViewAngle`처럼 씁니다.
 - 참, 거짓 값은 `is`, `has`, `can`으로 시작하고, 단위가 있는 숫자는 `heightCm`, `weightKg`처럼 단위를 붙입니다.
-- 컴포넌트 파일은 `PascalCase.tsx`, 나머지는 `kebab-case.ts`를 씁니다. 스타일은 컴포넌트 옆의 CSS Modules에 둡니다.
+- 컴포넌트 파일은 `PascalCase.tsx`, 나머지는 `kebab-case.ts`를 씁니다.
+- 스타일은 Tailwind 클래스로 씁니다. 색, 글자 크기, 간격은 `src/app/styles/global.css`의 `@theme`에 이름을 붙여 두고 `bg-tape`, `text-lead`, `px-gutter`처럼 가져다 씁니다. 클래스로 쓰기 어려운 줄자 눈금은 `tape-measure.css`에 있습니다.
 - 주석에는 코드로 알 수 없는 이유만 적습니다.
 
 ## 피팅 엔진

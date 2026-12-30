@@ -4,7 +4,6 @@ import {
   useBodyProfileStore,
   useCurrentMeasurements,
 } from '@/entities/body-profile';
-import styles from './HeightTapeSlider.module.css';
 
 interface HeightTapeSliderProps {
   /** 옆에 선 마네킹과 같은 축척으로 그리기 위한 무대 치수 */
@@ -26,7 +25,7 @@ export function HeightTapeSlider({ stageHeightCm, floorMarginCm }: HeightTapeSli
 
   return (
     <div
-      className={styles.tape}
+      className="absolute inset-y-0 w-11 [--centimeter:calc(100%/var(--stage-height-cm))] [--thumb-length:2.75rem] md:w-13"
       style={
         {
           '--stage-height-cm': stageHeightCm,
@@ -38,24 +37,30 @@ export function HeightTapeSlider({ stageHeightCm, floorMarginCm }: HeightTapeSli
         } as CSSProperties
       }
     >
-      <div className={styles.strip} aria-hidden="true">
+      <div
+        className="absolute bottom-[calc(var(--centimeter)*var(--floor-margin-cm))] h-[calc(var(--centimeter)*var(--tape-length-cm))] w-full shadow-[0_6px_18px_-8px] shadow-ink/45 tape-strip"
+        aria-hidden="true"
+      >
         {NUMBERED_MARKS.map((markCm) => (
           <span
             key={markCm}
-            className={styles.number}
+            className="absolute right-1 bottom-[calc(100%/var(--tape-length-cm)*var(--mark-cm))] -translate-y-[3px] text-xs leading-none font-semibold tabular-nums"
             style={{ '--mark-cm': markCm } as CSSProperties}
           >
             {markCm}
           </span>
         ))}
       </div>
-      <output className={styles.reading} aria-hidden="true">
+      <output
+        className="pointer-events-none absolute bottom-[calc(var(--centimeter)*(var(--floor-margin-cm)+var(--height-cm)))] left-full translate-y-1/2 bg-ink py-1 pr-2.5 pl-3.5 text-lead leading-[1.4] font-semibold whitespace-nowrap text-surface tabular-nums [clip-path:polygon(0_50%,0.5rem_0,100%_0,100%_100%,0.5rem_100%)]"
+        aria-hidden="true"
+      >
         {heightCm}
-        <small className={styles.unit}>cm</small>
+        <small className="ml-0.5 text-[0.75em] font-normal">cm</small>
       </output>
       <input
         type="range"
-        className={styles.slider}
+        className="absolute bottom-[calc(var(--centimeter)*(var(--floor-margin-cm)+var(--minimum-cm))-var(--thumb-length)/2)] left-0 tape-strip-range h-[calc(var(--centimeter)*(var(--maximum-cm)-var(--minimum-cm))+var(--thumb-length))] w-full cursor-ns-resize touch-none appearance-none bg-transparent [direction:rtl] [writing-mode:vertical-lr]"
         aria-label="키"
         aria-valuetext={`${heightCm}cm`}
         min={minimum}

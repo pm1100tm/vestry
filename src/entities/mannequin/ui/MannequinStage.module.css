@@ -1,9 +1,0 @@
-.stage {
-  position: absolute;
-  inset: 0;
-  cursor: grab;
-}
-
-.stage:active {
-  cursor: grabbing;
-}

@@ -3,7 +3,6 @@ import { ProductCard, productListQueryOptions } from '@/entities/product';
 import { ProductFilterBar, useProductFilters } from '@/features/filter-products';
 import { PRODUCT_LIST_SECTION_ID } from '@/shared/config';
 import { Button, Notice, Skeleton } from '@/shared/ui';
-import styles from './ProductCatalog.module.css';
 
 const SKELETON_CARD_COUNT = 8;
 const PRIORITY_CARD_COUNT = 4;
@@ -20,11 +19,14 @@ export function ProductCatalog() {
   return (
     <section
       id={PRODUCT_LIST_SECTION_ID}
-      className={styles.catalog}
+      className="grid gap-5 px-gutter py-section"
       aria-labelledby="catalog-title"
     >
-      <h2 id="catalog-title" className={styles.title}>
-        입어볼 수 있는 옷{products && <span className={styles.count}>{products.length}벌</span>}
+      <h2 id="catalog-title" className="text-title leading-tight font-bold">
+        입어볼 수 있는 옷
+        {products && (
+          <span className="ml-2 text-lead font-normal text-ink-muted">{products.length}벌</span>
+        )}
       </h2>
       <ProductFilterBar filters={filters} onChangeFilter={changeFilter} />
       {isError ? (
@@ -41,7 +43,10 @@ export function ProductCatalog() {
           action={<Button onClick={resetFilters}>조건 모두 지우기</Button>}
         />
       ) : (
-        <ul className={styles.grid} aria-busy={!products || isPlaceholderData}>
+        <ul
+          className="mt-3 grid grid-cols-2 gap-x-[clamp(0.75rem,1.6vw,1.5rem)] gap-y-[clamp(2rem,4vw,3.25rem)] md:grid-cols-3 lg:grid-cols-4"
+          aria-busy={!products || isPlaceholderData}
+        >
           {products
             ? products.map((product, index) => (
                 <li key={product.productId}>

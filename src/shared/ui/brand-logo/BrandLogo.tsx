@@ -13,8 +13,8 @@ export function BrandLogo({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 485 121" role="img" aria-label={SITE_NAME}>
       <path d={CLOTH_PATH} fill="currentColor" />
-      <path d={TAPE_PATH} fill="var(--color-tape)" />
-      <path d={TAPE_MARKS_PATH} stroke="var(--color-ink)" strokeWidth={5} />
+      <path d={TAPE_PATH} className="fill-tape" />
+      <path d={TAPE_MARKS_PATH} className="stroke-ink" strokeWidth={5} />
       <path d={LETTERS_PATH} transform="translate(98)" fill="currentColor" />
     </svg>
   );

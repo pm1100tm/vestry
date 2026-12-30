@@ -4,7 +4,6 @@ import {
   useCurrentMeasurements,
 } from '@/entities/body-profile';
 import { Button, NumberField } from '@/shared/ui';
-import styles from './BodyMeasurementForm.module.css';
 import { GenderSelector } from './GenderSelector';
 import { MeasurementSlider } from './MeasurementSlider';
 
@@ -26,16 +25,16 @@ export function BodyMeasurementForm({ estimatedGirthsCm }: BodyMeasurementFormPr
   const hasEnteredGirth = GIRTH_FIELDS.some(({ name }) => measurements[name] !== null);
 
   return (
-    <form className={styles.form} onSubmit={(event) => event.preventDefault()}>
+    <form className="grid gap-6" onSubmit={(event) => event.preventDefault()}>
       <GenderSelector />
       <MeasurementSlider measurementName="heightCm" />
       <MeasurementSlider measurementName="weightKg" />
-      <fieldset className={styles.girths}>
-        <legend className={styles.girthsLegend}>둘레 치수</legend>
-        <p className={styles.girthsHelp}>
+      <fieldset>
+        <legend className="font-semibold">둘레 치수</legend>
+        <p className="mt-1 mb-3 text-small text-ink-muted">
           비워 두면 키와 몸무게로 추정합니다. 줄자로 잰 값을 넣으면 더 정확해집니다.
         </p>
-        <div className={styles.girthFields}>
+        <div className="grid grid-cols-3 items-start gap-2.5">
           {GIRTH_FIELDS.map(({ name, girth, label }) => (
             <NumberField
               key={name}
@@ -50,7 +49,7 @@ export function BodyMeasurementForm({ estimatedGirthsCm }: BodyMeasurementFormPr
           ))}
         </div>
         {hasEnteredGirth && (
-          <Button variant="quiet" className={styles.clearButton} onClick={clearGirths}>
+          <Button variant="quiet" className="mt-2 -ml-3 text-small" onClick={clearGirths}>
             둘레 지우고 추정값 쓰기
           </Button>
         )}

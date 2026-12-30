@@ -1,5 +1,4 @@
 import { useId, useState } from 'react';
-import styles from './NumberField.module.css';
 
 interface NumberFieldProps {
   label: string;
@@ -54,14 +53,17 @@ export function NumberField({
   };
 
   return (
-    <div className={styles.field}>
-      <label htmlFor={inputId} className={isLabelHidden ? styles.hiddenLabel : styles.label}>
+    <div className="relative grid gap-1.5">
+      <label htmlFor={inputId} className={isLabelHidden ? 'sr-only' : 'text-small font-medium'}>
         {label}
       </label>
-      <span className={styles.box} data-invalid={isOutOfRange || undefined}>
+      <span
+        className="flex min-h-11 items-center rounded-sm border-[1.5px] border-line bg-surface px-2.5 focus-within:border-ink focus-within:ring-2 focus-within:ring-tape data-invalid:border-basting"
+        data-invalid={isOutOfRange || undefined}
+      >
         <input
           id={inputId}
-          className={styles.input}
+          className="w-full min-w-0 font-semibold tabular-nums shadow-none outline-none placeholder:text-small placeholder:font-normal placeholder:text-ink-muted"
           type="text"
           inputMode="numeric"
           maxLength={3}
@@ -74,10 +76,14 @@ export function NumberField({
           onChange={(event) => handleChange(event.currentTarget.value)}
           onBlur={handleBlur}
         />
-        <span className={styles.unit}>{unit}</span>
+        <span className="text-small text-ink-muted">{unit}</span>
       </span>
       {isOutOfRange && (
-        <span id={`${inputId}-hint`} className={styles.hint} role="status">
+        <span
+          id={`${inputId}-hint`}
+          className="text-small leading-[1.3] text-basting"
+          role="status"
+        >
           {minimum}~{maximum}
           {unit}
         </span>

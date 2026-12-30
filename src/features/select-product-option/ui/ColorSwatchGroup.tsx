@@ -1,6 +1,5 @@
 import { useId } from 'react';
 import type { ProductColor } from '@/entities/product';
-import styles from './ProductOptions.module.css';
 
 interface ColorSwatchGroupProps {
   colors: ProductColor[];
@@ -12,15 +11,19 @@ export function ColorSwatchGroup({ colors, selectedColor, onSelectColor }: Color
   const groupName = useId();
   return (
     <fieldset>
-      <legend className={styles.legend}>
-        색상 <span className={styles.selectedName}>{selectedColor.name}</span>
+      <legend className="mb-2.5 font-semibold">
+        색상 <span className="ml-1.5 font-normal text-ink-muted">{selectedColor.name}</span>
       </legend>
-      <div className={styles.options}>
+      <div className="flex flex-wrap gap-2.5">
         {colors.map(({ colorId, name, hex }) => (
-          <label key={colorId} className={styles.swatch} style={{ backgroundColor: hex }}>
+          <label
+            key={colorId}
+            className="relative size-11 rounded-full border border-ink/30 outline-offset-3 outline-ink has-checked:outline-[2.5px] has-focus-visible:ring-3 has-focus-visible:ring-tape has-focus-visible:outline-3"
+            style={{ backgroundColor: hex }}
+          >
             <input
               type="radio"
-              className={styles.radio}
+              className="absolute inset-0 size-full cursor-pointer opacity-0"
               name={groupName}
               aria-label={name}
               checked={colorId === selectedColor.colorId}

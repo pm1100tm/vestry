@@ -19,8 +19,9 @@ import { prefersReducedMotion } from '@/shared/lib/react-hooks';
 import { Button, ErrorBoundary, Notice } from '@/shared/ui';
 import { useFittingSession } from '../model/use-fitting-session';
 import { FitReport } from './FitReport';
-import styles from './FittingRoom.module.css';
 import { StageToolbar } from './StageToolbar';
+
+const PANEL_CLASS_NAME = 'grid content-start gap-6 bg-surface p-5 md:p-6';
 
 interface FittingRoomProps {
   product: Product;
@@ -59,26 +60,26 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
   return (
     <section
       id={FITTING_ROOM_SECTION_ID}
-      className={styles.room}
+      className="grid grid-cols-1 gap-5 bg-studio px-gutter pt-[clamp(1.5rem,3vw,2.25rem)] pb-[clamp(2.5rem,5vw,4.5rem)] md:grid-cols-2 md:gap-x-[clamp(1.5rem,3vw,3rem)] md:gap-y-6 xl:grid-cols-[minmax(17rem,21rem)_minmax(24rem,1fr)_minmax(17rem,21rem)]"
       aria-labelledby="fitting-room-title"
     >
-      <div className={styles.intro}>
-        <h2 id="fitting-room-title" className={styles.title}>
+      <div className="col-span-full">
+        <h2 id="fitting-room-title" className="mb-1 text-title leading-tight font-bold">
           내 몸에 입혀보기
         </h2>
         <p>치수를 넣으면 마네킹이 내 체형으로 바뀝니다. 마네킹을 끌면 원하는 쪽으로 돌아갑니다.</p>
       </div>
 
-      <div className={styles.body}>
-        <h3 className={styles.panelTitle}>내 치수</h3>
+      <div className={PANEL_CLASS_NAME}>
+        <h3 className="text-lead leading-[1.3] font-bold">내 치수</h3>
         <BodyMeasurementForm estimatedGirthsCm={session.girthsCm} />
       </div>
 
-      <div className={styles.stageColumn}>
-        <div className={styles.stage}>
+      <div className="grid content-start gap-3 max-xl:col-span-full max-xl:row-start-2">
+        <div className="relative h-[clamp(25rem,66svh,34rem)] overflow-hidden md:h-[clamp(28rem,100svh-var(--spacing-header)-14rem,46rem)]">
           <ErrorBoundary
             fallback={
-              <div className={styles.stageNotice}>
+              <div className="absolute inset-0 grid place-content-center">
                 <Notice
                   isUrgent
                   title="3D 화면을 열 수 없습니다"
@@ -98,7 +99,7 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
             />
           </ErrorBoundary>
           {zoom === 1 && (
-            <div className={styles.tape}>
+            <div className="absolute inset-y-0 left-[max(0px,50%-15rem)]">
               <HeightTapeSlider
                 stageHeightCm={STAGE_VISIBLE_HEIGHT_CM}
                 floorMarginCm={STAGE_FLOOR_MARGIN_CM}
@@ -106,7 +107,7 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
             </div>
           )}
           {session.hasError ? (
-            <div className={styles.stageNotice}>
+            <div className="absolute inset-0 grid place-content-center">
               <Notice
                 isUrgent
                 title="3D 파일을 받지 못했습니다"
@@ -116,7 +117,10 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
             </div>
           ) : (
             stageMessage && (
-              <p className={styles.stageMessage} role="status">
+              <p
+                className="absolute top-0 right-0 bg-ink px-3 py-1.5 text-small text-surface"
+                role="status"
+              >
                 {stageMessage}
               </p>
             )
@@ -133,10 +137,10 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
         />
       </div>
 
-      <div className={styles.outfit}>
-        <h3 className={styles.panelTitle}>{product.name}</h3>
+      <div className={PANEL_CLASS_NAME}>
+        <h3 className="text-lead leading-[1.3] font-bold">{product.name}</h3>
         {isOtherGenderProduct && (
-          <p className={styles.genderNotice}>
+          <p className="border-l-3 border-tape pl-3 text-small">
             {PRODUCT_TARGET_GENDER_LABELS[product.targetGender]}용으로 만든 옷이라 어깨와 기장이
             다르게 보일 수 있습니다.
           </p>

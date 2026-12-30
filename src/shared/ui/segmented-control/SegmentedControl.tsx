@@ -1,6 +1,4 @@
-import clsx from 'clsx';
 import { useId } from 'react';
-import styles from './SegmentedControl.module.css';
 
 interface SegmentedControlOption<TValue extends string> {
   value: TValue;
@@ -25,19 +23,24 @@ export function SegmentedControl<TValue extends string>({
   const groupName = useId();
   return (
     <fieldset>
-      <legend className={clsx(styles.legend, isLegendHidden && styles.hidden)}>{legend}</legend>
-      <div className={styles.track}>
+      <legend className={isLegendHidden ? 'sr-only' : 'mb-2 font-semibold'}>{legend}</legend>
+      <div className="flex rounded-sm border-[1.5px] border-ink bg-surface">
         {options.map(({ value, label }) => (
-          <label key={value} className={styles.segment}>
+          <label
+            key={value}
+            className="relative flex-1 not-first:border-l-[1.5px] not-first:border-ink"
+          >
             <input
               type="radio"
-              className={styles.radio}
+              className="peer absolute inset-0 size-full cursor-pointer opacity-0"
               name={groupName}
               value={value}
               checked={value === selectedValue}
               onChange={() => onSelect(value)}
             />
-            <span className={styles.label}>{label}</span>
+            <span className="flex min-h-11 items-center justify-center px-4 whitespace-nowrap outline-offset-3 outline-ink peer-checked:bg-ink peer-checked:font-semibold peer-checked:text-surface peer-focus-visible:ring-3 peer-focus-visible:ring-tape peer-focus-visible:outline-3">
+              {label}
+            </span>
           </label>
         ))}
       </div>

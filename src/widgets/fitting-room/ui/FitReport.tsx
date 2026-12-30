@@ -1,6 +1,6 @@
+import clsx from 'clsx';
 import type { FitVerdict, GirthPart, PartFit, SizeRecommendation } from '@/entities/product';
 import { Button } from '@/shared/ui';
-import styles from './FitReport.module.css';
 
 interface FitReportProps {
   partFits: PartFit[];
@@ -15,6 +15,10 @@ const VERDICT_LABELS: Record<FitVerdict, string> = {
   comfortable: '맞아요',
   loose: '커요',
 };
+
+const CELL_CLASS_NAME = 'border-b py-2 text-right font-normal whitespace-nowrap first:text-left';
+const HEADER_CELL_CLASS_NAME = clsx(CELL_CLASS_NAME, 'border-ink text-small text-ink-muted');
+const BODY_CELL_CLASS_NAME = clsx(CELL_CLASS_NAME, 'border-line');
 
 const formatEase = (easeCm: number) => `${easeCm > 0 ? '+' : ''}${easeCm}cm`;
 
@@ -34,28 +38,35 @@ export function FitReport({
   onSelectSize,
 }: FitReportProps) {
   return (
-    <div className={styles.report}>
-      <p className={styles.conclusion} role="status">
+    <div className="grid gap-3">
+      <p className="font-semibold" role="status">
         {describeRecommendation(recommendation, selectedSizeName)}
       </p>
-      <table className={styles.table}>
+      <table className="w-full tabular-nums">
         <thead>
           <tr>
-            <th scope="col">부위</th>
-            <th scope="col">내 몸</th>
-            <th scope="col">옷 {selectedSizeName}</th>
-            <th scope="col">여유</th>
+            {['부위', '내 몸', `옷 ${selectedSizeName}`, '여유'].map((heading) => (
+              <th key={heading} scope="col" className={HEADER_CELL_CLASS_NAME}>
+                {heading}
+              </th>
+            ))}
           </tr>
         </thead>
         <tbody>
           {partFits.map(({ part, bodyCm, garmentCm, easeCm, verdict }) => (
             <tr key={part}>
-              <th scope="row">{PART_LABELS[part]}</th>
-              <td>{bodyCm}</td>
-              <td>{garmentCm}</td>
-              <td className={styles[verdict]}>
+              <th scope="row" className={BODY_CELL_CLASS_NAME}>
+                {PART_LABELS[part]}
+              </th>
+              <td className={BODY_CELL_CLASS_NAME}>{bodyCm}</td>
+              <td className={BODY_CELL_CLASS_NAME}>{garmentCm}</td>
+              <td className={BODY_CELL_CLASS_NAME}>
                 {formatEase(easeCm)}{' '}
-                <span className={styles.verdict}>{VERDICT_LABELS[verdict]}</span>
+                <span
+                  className={clsx('font-semibold', verdict !== 'comfortable' && 'text-basting')}
+                >
+                  {VERDICT_LABELS[verdict]}
+                </span>
               </td>
             </tr>
           ))}
