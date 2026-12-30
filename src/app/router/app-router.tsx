@@ -4,6 +4,9 @@ import { NotFoundPage } from '@/pages/not-found';
 import { ProductDetailPage } from '@/pages/product-detail';
 import { ROUTE_PATTERNS } from '@/shared/config';
 import { ShopLayout } from '../layouts/ShopLayout';
+import { assignHistoryEntryKey } from './assign-history-entry-key';
+
+assignHistoryEntryKey();
 
 export const appRouter = createBrowserRouter([
   {
