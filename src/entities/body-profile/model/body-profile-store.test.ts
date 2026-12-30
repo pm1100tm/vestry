@@ -30,4 +30,22 @@ describe('useBodyProfileStore', () => {
       waistCm: null,
     });
   });
+
+  it('저장해 둔 치수를 불러오면 성별까지 바꾸고, 다른 성별의 입력은 남긴다', () => {
+    const { applyMeasurements, changeMeasurement } = useBodyProfileStore.getState();
+    changeMeasurement('heightCm', 171);
+    const savedMeasurements = {
+      heightCm: 181,
+      weightKg: 77,
+      chestCm: 100,
+      waistCm: null,
+      hipsCm: null,
+    };
+    applyMeasurements('male', savedMeasurements);
+
+    const { gender, measurementsByGender } = useBodyProfileStore.getState();
+    expect(gender).toBe('male');
+    expect(measurementsByGender.male).toEqual(savedMeasurements);
+    expect(measurementsByGender.female.heightCm).toBe(171);
+  });
 });

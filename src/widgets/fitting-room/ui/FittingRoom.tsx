@@ -7,6 +7,7 @@ import {
   type ViewAngleRequest,
 } from '@/entities/mannequin';
 import { PRODUCT_TARGET_GENDER_LABELS, type Product } from '@/entities/product';
+import { BodyPresetPicker } from '@/features/apply-body-preset';
 import { OutfitCompanionPicker } from '@/features/coordinate-outfit';
 import { BodyMeasurementForm, HeightTapeSlider } from '@/features/edit-body-measurements';
 import {
@@ -72,6 +73,7 @@ export function FittingRoom({ product, optionSelection }: FittingRoomProps) {
 
       <div className={PANEL_CLASS_NAME}>
         <h3 className="text-lead leading-[1.3] font-bold">내 치수</h3>
+        <BodyPresetPicker />
         <BodyMeasurementForm estimatedGirthsCm={session.girthsCm} />
       </div>
 

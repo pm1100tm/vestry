@@ -34,6 +34,8 @@ export function NumberField({
   const draftNumber = draftText ? Number(draftText) : null;
   const isOutOfRange = draftNumber !== null && (draftNumber < minimum || draftNumber > maximum);
 
+  const rangeHint = `${minimum}~${maximum}${unit}`;
+
   const handleChange = (nextText: string) => {
     if (!/^\d*$/.test(nextText)) return;
     setDraftText(nextText);
@@ -63,6 +65,11 @@ export function NumberField({
       >
         <input
           id={inputId}
+          // 범위를 벗어난 채로 Enter 를 눌러 이전 값이 저장되는 일을 막는다.
+          ref={(input) => {
+            input?.setCustomValidity(isOutOfRange ? rangeHint : '');
+          }}
+          required={!isOptional}
           className="w-full min-w-0 font-semibold tabular-nums shadow-none outline-none placeholder:text-small placeholder:font-normal placeholder:text-ink-muted"
           type="text"
           inputMode="numeric"
@@ -84,8 +91,7 @@ export function NumberField({
           className="text-small leading-[1.3] text-basting"
           role="status"
         >
-          {minimum}~{maximum}
-          {unit}
+          {rangeHint}
         </span>
       )}
     </div>

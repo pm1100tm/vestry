@@ -1,0 +1,140 @@
+[
+  {
+    "purchaseId": "20261224-0001",
+    "purchasedOn": "2026-12-24",
+    "purchaseLines": [
+      {
+        "productId": "cable-turtleneck",
+        "productName": "케이블 터틀넥 니트",
+        "colorId": "oatmeal",
+        "colorName": "오트밀",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 89000
+      },
+      {
+        "productId": "wide-slacks",
+        "productName": "하이웨이스트 와이드 슬랙스",
+        "colorId": "graphite",
+        "colorName": "그래파이트",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 85000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20261212-0001",
+    "purchasedOn": "2026-12-12",
+    "purchaseLines": [
+      {
+        "productId": "hooded-sweatshirt",
+        "productName": "하프집 후드 스웨트셔츠",
+        "colorId": "grey",
+        "colorName": "그레이",
+        "sizeName": "L",
+        "quantity": 1,
+        "unitPrice": 79000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20261121-0001",
+    "purchasedOn": "2026-11-21",
+    "purchaseLines": [
+      {
+        "productId": "belted-coat",
+        "productName": "벨티드 울 코트",
+        "colorId": "camel",
+        "colorName": "카멜",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 209000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20261020-0001",
+    "purchasedOn": "2026-10-20",
+    "purchaseLines": [
+      {
+        "productId": "long-cardigan",
+        "productName": "오픈 롱 카디건",
+        "colorId": "cocoa",
+        "colorName": "코코아",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 98000
+      },
+      {
+        "productId": "a-line-skirt",
+        "productName": "A라인 미디 스커트",
+        "colorId": "navy",
+        "colorName": "네이비",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 59000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20260915-0001",
+    "purchasedOn": "2026-09-15",
+    "purchaseLines": [
+      {
+        "productId": "semi-crop-tee",
+        "productName": "세미크롭 티셔츠",
+        "colorId": "white",
+        "colorName": "화이트",
+        "sizeName": "M",
+        "quantity": 2,
+        "unitPrice": 29000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20260830-0001",
+    "purchasedOn": "2026-08-30",
+    "purchaseLines": [
+      {
+        "productId": "work-shirt",
+        "productName": "투포켓 워크 셔츠",
+        "colorId": "sky",
+        "colorName": "스카이",
+        "sizeName": "L",
+        "quantity": 1,
+        "unitPrice": 65000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20260720-0001",
+    "purchasedOn": "2026-07-20",
+    "purchaseLines": [
+      {
+        "productId": "washed-denim",
+        "productName": "워싱 스트레이트 데님",
+        "colorId": "mid-blue",
+        "colorName": "중청",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 79000
+      }
+    ]
+  },
+  {
+    "purchaseId": "20260603-0001",
+    "purchasedOn": "2026-06-03",
+    "purchaseLines": [
+      {
+        "productId": "shift-dress",
+        "productName": "슬리브리스 시프트 원피스",
+        "colorId": "navy",
+        "colorName": "네이비",
+        "sizeName": "M",
+        "quantity": 1,
+        "unitPrice": 99000
+      }
+    ]
+  }
+]

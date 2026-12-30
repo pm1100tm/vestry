@@ -1,6 +1,7 @@
 export { Badge } from './badge/Badge';
 export { BrandLogo } from './brand-logo/BrandLogo';
 export { Button, ButtonLink } from './button/Button';
+export { ConfirmDialog } from './confirm-dialog/ConfirmDialog';
 export { ErrorBoundary } from './error-boundary/ErrorBoundary';
 export { Icon, type IconName } from './icon/Icon';
 export { Notice } from './notice/Notice';
@@ -10,3 +11,4 @@ export { SegmentedControl } from './segmented-control/SegmentedControl';
 export { SideDrawer } from './side-drawer/SideDrawer';
 export { Skeleton } from './skeleton/Skeleton';
 export { Switch } from './switch/Switch';
+export { TextField } from './text-field/TextField';

@@ -1,4 +1,5 @@
 import {
+  BODY_MEASUREMENT_LABELS,
   BODY_MEASUREMENT_LIMITS,
   useBodyProfileStore,
   useCurrentMeasurements,
@@ -13,9 +14,9 @@ interface BodyMeasurementFormProps {
 }
 
 const GIRTH_FIELDS = [
-  { name: 'chestCm', girth: 'chest', label: '가슴둘레' },
-  { name: 'waistCm', girth: 'waist', label: '허리둘레' },
-  { name: 'hipsCm', girth: 'hips', label: '엉덩이둘레' },
+  { name: 'chestCm', girth: 'chest' },
+  { name: 'waistCm', girth: 'waist' },
+  { name: 'hipsCm', girth: 'hips' },
 ] as const;
 
 export function BodyMeasurementForm({ estimatedGirthsCm }: BodyMeasurementFormProps) {
@@ -35,11 +36,10 @@ export function BodyMeasurementForm({ estimatedGirthsCm }: BodyMeasurementFormPr
           비워 두면 키와 몸무게로 추정합니다. 줄자로 잰 값을 넣으면 더 정확해집니다.
         </p>
         <div className="grid grid-cols-3 items-start gap-2.5">
-          {GIRTH_FIELDS.map(({ name, girth, label }) => (
+          {GIRTH_FIELDS.map(({ name, girth }) => (
             <NumberField
               key={name}
-              label={label}
-              unit="cm"
+              {...BODY_MEASUREMENT_LABELS[name]}
               isOptional
               value={measurements[name]}
               placeholder={estimatedGirthsCm ? `약 ${Math.round(estimatedGirthsCm[girth])}` : ''}

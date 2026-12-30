@@ -1,4 +1,5 @@
 import {
+  BODY_MEASUREMENT_LABELS,
   BODY_MEASUREMENT_LIMITS,
   useBodyProfileStore,
   useCurrentMeasurements,
@@ -9,16 +10,11 @@ interface MeasurementSliderProps {
   measurementName: 'heightCm' | 'weightKg';
 }
 
-const MEASUREMENT_LABELS = {
-  heightCm: { label: '키', unit: 'cm' },
-  weightKg: { label: '몸무게', unit: 'kg' },
-};
-
 /** 숫자로 입력하거나 줄자를 밀어서 맞춘다. */
 export function MeasurementSlider({ measurementName }: MeasurementSliderProps) {
   const value = useCurrentMeasurements()[measurementName];
   const changeMeasurement = useBodyProfileStore((state) => state.changeMeasurement);
-  const { label, unit } = MEASUREMENT_LABELS[measurementName];
+  const { label, unit } = BODY_MEASUREMENT_LABELS[measurementName];
   const { minimum, maximum } = BODY_MEASUREMENT_LIMITS[measurementName];
 
   return (

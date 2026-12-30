@@ -36,6 +36,8 @@ interface BodyProfileState {
     value: BodyMeasurements[TName],
   ) => void;
   clearGirths: () => void;
+  /** 저장해 둔 치수를 지금 치수로 쓴다. */
+  applyMeasurements: (gender: BodyGender, measurements: BodyMeasurements) => void;
 }
 
 const UNMEASURED_GIRTHS = { chestCm: null, waistCm: null, hipsCm: null };
@@ -59,6 +61,11 @@ export const useBodyProfileStore = create<BodyProfileState>()(
         selectGender: (gender) => set({ gender }),
         changeMeasurement: (name, value) => updateCurrentMeasurements({ [name]: value }),
         clearGirths: () => updateCurrentMeasurements(UNMEASURED_GIRTHS),
+        applyMeasurements: (gender, measurements) =>
+          set(({ measurementsByGender }) => ({
+            gender,
+            measurementsByGender: { ...measurementsByGender, [gender]: measurements },
+          })),
       };
     },
     { name: 'gabong-body-profile', version: 1 },

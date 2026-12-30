@@ -1,4 +1,5 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useRef, type ReactNode } from 'react';
+import { useModalDialog } from '@/shared/lib/react-hooks';
 import { Icon } from '../icon/Icon';
 
 interface SideDrawerProps {
@@ -9,16 +10,9 @@ interface SideDrawerProps {
   footer?: ReactNode;
 }
 
-/** 브라우저 기본 dialog 를 써서 초점 가두기와 Esc 닫기를 맡긴다. */
 export function SideDrawer({ title, isOpen, onClose, children, footer }: SideDrawerProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (isOpen && !dialog.open) dialog.showModal();
-    if (!isOpen && dialog.open) dialog.close();
-  }, [isOpen]);
+  const dialogRef = useModalDialog(isOpen);
+  const isPressStartedOnBackdropRef = useRef(false);
 
   return (
     <dialog
@@ -26,8 +20,13 @@ export function SideDrawer({ title, isOpen, onClose, children, footer }: SideDra
       className="ml-auto h-dvh max-h-none w-[min(27rem,100vw)] max-w-none overscroll-contain bg-surface text-ink backdrop:bg-ink/45 open:animate-drawer-in"
       aria-label={title}
       onClose={onClose}
+      onPointerDown={(event) => {
+        isPressStartedOnBackdropRef.current = event.target === event.currentTarget;
+      }}
       onClick={(event) => {
-        if (event.target === event.currentTarget) onClose();
+        // 입력칸의 글자를 끌어 고르다 바깥에서 손을 떼도 click 은 dialog 에서 일어난다.
+        const isBackdropClick = event.target === event.currentTarget;
+        if (isBackdropClick && isPressStartedOnBackdropRef.current) onClose();
       }}
     >
       <div className="flex h-full flex-col">
