@@ -8,7 +8,6 @@ import {
 } from '../lib/stage-framing';
 import type { DressedMannequin } from '../model/use-dressed-mannequin';
 import { DressedMannequinModel } from './DressedMannequinModel';
-import styles from './MannequinStage.module.css';
 import { StudioScene } from './StudioScene';
 import { TurntableControls, type ViewAngleRequest } from './TurntableControls';
 
@@ -49,7 +48,12 @@ export function MannequinStage({
   const frameloop = !isOnScreen ? 'never' : isAutoRotating ? 'always' : 'demand';
 
   return (
-    <div ref={elementRef} className={styles.stage} role="img" aria-label={label}>
+    <div
+      ref={elementRef}
+      className="absolute inset-0 cursor-grab active:cursor-grabbing"
+      role="img"
+      aria-label={label}
+    >
       <Canvas
         shadows="percentage"
         dpr={[1, 2]}

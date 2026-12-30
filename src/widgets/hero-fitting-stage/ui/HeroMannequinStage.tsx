@@ -10,7 +10,6 @@ import {
 import { recommendSize, type Product } from '@/entities/product';
 import { HeightTapeSlider } from '@/features/edit-body-measurements';
 import { prefersReducedMotion } from '@/shared/lib/react-hooks';
-import styles from './HeroFittingStage.module.css';
 
 interface HeroMannequinStageProps {
   looks: Array<{ productId: string; colorId: string }>;
@@ -53,13 +52,17 @@ export default function HeroMannequinStage({ looks, wornProducts }: HeroMannequi
         onDragStart={() => setIsAutoRotating(false)}
         label={`키 ${measurements.heightCm}cm, 몸무게 ${measurements.weightKg}kg 체형의 회색 마네킹`}
       />
-      <div className={styles.tape}>
+      <div className="absolute inset-y-0 left-[calc(50%+4rem)] md:left-[calc(50%+min(17vh,9.5rem))]">
         <HeightTapeSlider
           stageHeightCm={STAGE_VISIBLE_HEIGHT_CM}
           floorMarginCm={STAGE_FLOOR_MARGIN_CM}
         />
       </div>
-      {!mannequin && <p className={styles.stageMessage}>마네킹을 세우는 중</p>}
+      {!mannequin && (
+        <p className="absolute inset-0 grid place-content-center text-ink-muted">
+          마네킹을 세우는 중
+        </p>
+      )}
     </>
   );
 }

@@ -3,7 +3,6 @@ import {
   PRODUCT_CATEGORY_LABELS,
   type ProductListFilters,
 } from '@/entities/product';
-import styles from './ProductFilterBar.module.css';
 
 interface ProductFilterBarProps {
   filters: ProductListFilters;
@@ -20,13 +19,17 @@ const CATEGORY_OPTIONS = [
 
 export function ProductFilterBar({ filters, onChangeFilter }: ProductFilterBarProps) {
   return (
-    <div className={styles.bar}>
-      <div className={styles.categories} role="group" aria-label="옷 종류">
+    <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+      <div
+        className="-mx-3 flex max-w-full [scrollbar-width:none] gap-1 overflow-x-auto"
+        role="group"
+        aria-label="옷 종류"
+      >
         {CATEGORY_OPTIONS.map(({ value, label }) => (
           <button
             key={label}
             type="button"
-            className={styles.category}
+            className="min-h-11 px-3 whitespace-nowrap text-ink-muted -outline-offset-3 hover:text-ink aria-pressed:font-semibold aria-pressed:text-ink aria-pressed:tape-underline-3"
             aria-pressed={filters.category === value}
             onClick={() => onChangeFilter('category', value)}
           >
@@ -34,9 +37,9 @@ export function ProductFilterBar({ filters, onChangeFilter }: ProductFilterBarPr
           </button>
         ))}
       </div>
-      <div className={styles.selects}>
+      <div className="flex gap-2">
         <select
-          className={styles.select}
+          className="min-h-11 rounded-sm border-[1.5px] border-line bg-surface px-2"
           aria-label="성별"
           value={filters.gender ?? ''}
           onChange={(event) => onChangeFilter('gender', event.currentTarget.value || undefined)}
@@ -46,7 +49,7 @@ export function ProductFilterBar({ filters, onChangeFilter }: ProductFilterBarPr
           <option value="male">남성</option>
         </select>
         <select
-          className={styles.select}
+          className="min-h-11 rounded-sm border-[1.5px] border-line bg-surface px-2"
           aria-label="정렬"
           value={filters.sortOrder ?? 'popular'}
           onChange={(event) => onChangeFilter('sort', event.currentTarget.value)}

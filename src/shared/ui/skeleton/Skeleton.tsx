@@ -1,5 +1,4 @@
 import type { CSSProperties } from 'react';
-import styles from './Skeleton.module.css';
 
 interface SkeletonProps {
   width?: CSSProperties['width'];
@@ -9,6 +8,10 @@ interface SkeletonProps {
 
 export function Skeleton({ width = '100%', height, aspectRatio }: SkeletonProps) {
   return (
-    <span className={styles.skeleton} style={{ width, height, aspectRatio }} aria-hidden="true" />
+    <span
+      className="block animate-skeleton bg-studio-light"
+      style={{ width, height, aspectRatio }}
+      aria-hidden="true"
+    />
   );
 }

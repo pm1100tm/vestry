@@ -4,7 +4,6 @@ import {
   useCurrentMeasurements,
 } from '@/entities/body-profile';
 import { NumberField, RangeSlider } from '@/shared/ui';
-import styles from './MeasurementSlider.module.css';
 
 interface MeasurementSliderProps {
   measurementName: 'heightCm' | 'weightKg';
@@ -23,8 +22,8 @@ export function MeasurementSlider({ measurementName }: MeasurementSliderProps) {
   const { minimum, maximum } = BODY_MEASUREMENT_LIMITS[measurementName];
 
   return (
-    <div className={styles.row}>
-      <span className={styles.label} aria-hidden="true">
+    <div className="grid grid-cols-[1fr_6.5rem] items-center gap-x-4 gap-y-2">
+      <span className="font-semibold" aria-hidden="true">
         {label}
       </span>
       <NumberField
@@ -39,7 +38,7 @@ export function MeasurementSlider({ measurementName }: MeasurementSliderProps) {
         }}
       />
       <RangeSlider
-        className={styles.slider}
+        className="col-span-full"
         label={`${label} 조절`}
         unit={unit}
         value={value}

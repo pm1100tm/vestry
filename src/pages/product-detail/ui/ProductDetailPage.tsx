@@ -10,7 +10,9 @@ import { Button, ButtonLink, Notice, Skeleton } from '@/shared/ui';
 import { ProductDescription } from '@/widgets/product-description';
 import { ProductGallery } from '@/widgets/product-gallery';
 import { ProductPurchasePanel } from '@/widgets/product-purchase-panel';
-import styles from './ProductDetailPage.module.css';
+
+const OVERVIEW_CLASS_NAME =
+  'mx-auto grid max-w-360 grid-cols-1 items-start gap-[clamp(2rem,5vw,5rem)] px-gutter pb-section md:grid-cols-[minmax(0,1fr)_minmax(17rem,1fr)] md:pt-6 lg:grid-cols-[minmax(0,7fr)_minmax(20rem,5fr)]';
 
 /** 3D 라이브러리가 들어 있어 상품 사진과 가격을 먼저 보여 준 뒤에 받는다. */
 const FittingRoom = lazy(() =>
@@ -34,13 +36,16 @@ function ProductDetail({ product }: { product: Product }) {
 
   return (
     <main>
-      <div className={styles.overview}>
+      <div className={OVERVIEW_CLASS_NAME}>
         <ProductGallery images={images} />
         <ProductPurchasePanel product={product} optionSelection={optionSelection} />
       </div>
       <Suspense
         fallback={
-          <div id={FITTING_ROOM_SECTION_ID} className={styles.fittingRoomPlaceholder}>
+          <div
+            id={FITTING_ROOM_SECTION_ID}
+            className="grid min-h-192 place-content-center bg-studio text-ink-muted"
+          >
             피팅룸을 여는 중
           </div>
         }
@@ -61,7 +66,7 @@ export function ProductDetailPage() {
   if (error) {
     const isMissingProduct = error instanceof ApiError && error.status === 404;
     return (
-      <main className={styles.message}>
+      <main className="px-gutter py-section">
         {isMissingProduct ? (
           <Notice
             title="찾는 상품이 없습니다"
@@ -81,7 +86,7 @@ export function ProductDetailPage() {
   }
 
   return (
-    <main className={styles.overview} aria-busy="true">
+    <main className={OVERVIEW_CLASS_NAME} aria-busy="true">
       <Skeleton aspectRatio="4 / 5" />
       <Skeleton height="24rem" />
     </main>

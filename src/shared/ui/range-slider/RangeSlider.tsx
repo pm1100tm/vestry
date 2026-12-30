@@ -1,6 +1,5 @@
 import clsx from 'clsx';
 import type { CSSProperties } from 'react';
-import styles from './RangeSlider.module.css';
 
 interface RangeSliderProps {
   label: string;
@@ -27,7 +26,10 @@ export function RangeSlider({
   return (
     <input
       type="range"
-      className={clsx(styles.slider, className)}
+      className={clsx(
+        'tape-range h-9 w-full cursor-pointer appearance-none bg-transparent',
+        className,
+      )}
       aria-label={label}
       aria-valuetext={`${value}${unit}`}
       min={minimum}

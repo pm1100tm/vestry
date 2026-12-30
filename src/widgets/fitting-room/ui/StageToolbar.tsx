@@ -1,6 +1,5 @@
 import type { ViewAngle } from '@/entities/mannequin';
 import { Icon, Switch } from '@/shared/ui';
-import styles from './StageToolbar.module.css';
 
 interface StageToolbarProps {
   isAutoRotating: boolean;
@@ -18,6 +17,9 @@ const VIEW_ANGLES: Array<{ angle: ViewAngle; label: string; description: string 
   { angle: 'back', label: '뒤', description: '뒷모습 보기' },
 ];
 
+const TOOLBAR_BUTTON_CLASS_NAME =
+  'grid size-11 place-items-center font-semibold not-first:border-l not-first:border-line enabled:hover:bg-tape disabled:cursor-not-allowed disabled:text-line';
+
 const MINIMUM_ZOOM = 1;
 const MAXIMUM_ZOOM = 2;
 const ZOOM_STEP = 0.25;
@@ -32,13 +34,17 @@ export function StageToolbar({
   onChangeZoom,
 }: StageToolbarProps) {
   return (
-    <div className={styles.toolbar} role="toolbar" aria-label="마네킹 보기 조절">
-      <div className={styles.buttons}>
+    <div
+      className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1"
+      role="toolbar"
+      aria-label="마네킹 보기 조절"
+    >
+      <div className="flex rounded-sm border-[1.5px] border-ink bg-surface">
         {VIEW_ANGLES.map(({ angle, label, description }) => (
           <button
             key={angle}
             type="button"
-            className={styles.button}
+            className={TOOLBAR_BUTTON_CLASS_NAME}
             aria-label={description}
             onClick={() => onSelectViewAngle(angle)}
           >
@@ -47,7 +53,7 @@ export function StageToolbar({
         ))}
         <button
           type="button"
-          className={styles.button}
+          className={TOOLBAR_BUTTON_CLASS_NAME}
           aria-label="멀리 보기"
           disabled={zoom <= MINIMUM_ZOOM}
           onClick={() => onChangeZoom(zoom - ZOOM_STEP)}
@@ -56,7 +62,7 @@ export function StageToolbar({
         </button>
         <button
           type="button"
-          className={styles.button}
+          className={TOOLBAR_BUTTON_CLASS_NAME}
           aria-label="가까이 보기"
           disabled={zoom >= MAXIMUM_ZOOM}
           onClick={() => onChangeZoom(zoom + ZOOM_STEP)}
@@ -64,7 +70,7 @@ export function StageToolbar({
           <Icon name="plus" size={20} />
         </button>
       </div>
-      <div className={styles.switches}>
+      <div className="flex gap-4">
         <Switch label="자동 회전" isOn={isAutoRotating} onToggle={onToggleAutoRotation} />
         <Switch label="옷 입히기" isOn={isDressed} onToggle={onToggleDressed} />
       </div>
